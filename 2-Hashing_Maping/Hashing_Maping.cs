@@ -15,8 +15,26 @@ public static class Hashing_Maping
         }
         if (number > Hash.Length-1) return 0;
         return Hash[number];
+    }
+
+
+    public static int Nappears(char charach,string s)
+    {
+        if (s.Length <=0)return 0;
+         if (charach < 'a' || charach > 'z') return 0;
+        s = s.ToLower();
+        charach = char.ToLower(charach);
+
+         int[] Hash = new int[26];
+
+        for (int i = 0 ; i < s.Length ; i++)
+        {
+           if (s[i] >= 'a' && s[i] <= 'z')
+            Hash[s[i]-'a']++;
+        }
         
-        
+        return Hash[charach-'a'];
+
     }
 
 }

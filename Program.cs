@@ -4,8 +4,8 @@ class Program
 {
     static void Main(string[] args)
     {
-      int [] arr = {3,1,2,2,2,2,2,2,2};
-      int count = Hashing_Maping.Nappears(arr,2,10);
+      string s = "AdelAhmed";
+      int count = Hashing_Maping.Nappears('b',s);
       Console.WriteLine(count);
       
     }
