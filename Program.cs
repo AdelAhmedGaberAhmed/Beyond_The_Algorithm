@@ -4,7 +4,8 @@ class Program
 {
     static void Main(string[] args)
     {
-      int res =  MultipleRecursionCalls.FabbNumber(5);
-      Console.Write(res);
+      int [] arr = {3,1,2};
+      List<int> Ds = new List<int>();
+      MultipleRecursionCalls.SubSequnece(0,Ds,arr);
     }
 }
